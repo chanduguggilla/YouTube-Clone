@@ -1,0 +1,165 @@
+.header{
+    height:55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:100;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(228,228,228);
+}
+.left-section{
+    display:flex;
+    align-items: center;
+}
+.middle-section{
+    display:flex;
+    align-items: center;
+    flex:1;
+    margin-left: 70px;
+    margin-right:35px;
+    max-width: 500px;
+}
+.right-section{
+    width:180px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+.hamburger-logo{
+    height:24px;
+    margin-left: 25px;
+    margin-right:25px;
+    cursor:pointer;
+}
+.youtube-logo{
+    height:22px;
+    cursor:pointer;
+}
+.searchbar{
+    flex: 1;
+    height:37px;
+    width:0;
+    padding-left: 10px;
+    font-size: 18px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    border-radius: 2px;
+    box-shadow: inset 1px 2px 3px rgba(0,0,0,0.10);
+}
+.searchbar::placeholder{
+    font-family: Roboto,Arial;
+    font-size: 18px;
+}
+.voice-logo{
+    height:41px;
+    width:40px;
+    border-radius: 20px;
+    border:none;
+    background-color: rgb(244, 244, 244);
+    cursor:pointer;
+}
+.voice-icon{
+    height: 25px;
+}
+.search-icon{
+    height:25px;
+}
+.search-logo{
+    height:41px;
+    width:66px;
+    background-color: rgb(240, 240, 240);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    margin-left: -1;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.search-logo ,.voice-logo,.upload,
+.Apps,.Noti,.MyProfile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.search-logo .Tooltip,.voice-logo .Tooltip{
+     position: absolute;
+     background-color: gray;
+     color:white;
+     font-family: Roboto,Arial;
+     font-size: 12px;
+     padding-top:4px ;
+     padding-bottom:4px;
+     padding-right:8px ;
+     padding-left: 8px;
+     border-radius: 2px;
+     bottom:-30px;
+     opacity: 0;
+     transition: opacity 0.15s;
+     pointer-events: none;
+     white-space: nowrap;
+}
+.upload .Tooltip,.Apps .Tooltip,.Noti .Tooltip,.MyProfile .Tooltip{
+     position: absolute;
+     background-color: gray;
+     color:white;
+     font-family: Roboto,Arial;
+     font-size: 12px;
+     padding-top:4px ;
+     padding-bottom:4px;
+     padding-right:8px ;
+     padding-left: 8px;
+     border-radius: 2px;
+     bottom:-38px;
+     opacity: 0;
+     transition: opacity 0.15s;
+     pointer-events: none;
+     white-space: nowrap;
+}
+.search-logo:hover .Tooltip,.voice-logo:hover .Tooltip,.upload:hover .Tooltip,
+.Apps:hover .Tooltip,.MyProfile:hover .Tooltip,.Noti:hover .Tooltip{
+    opacity: 1;
+}
+.upload-icon{
+    height:25px;
+    cursor:pointer;
+}
+.apps-icon{
+    height:25px;
+    cursor:pointer;
+}
+.noti-icon{
+    height:25px;
+    cursor:pointer;
+}
+.notification{
+    position:relative;
+}
+.noti-count{
+    position:absolute;
+    top:-2px;
+    right:-5px;
+    background-color: rgb(201, 0, 0);
+    color:white;
+    font-family: Roboto,Arial;
+    font-size: 11px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 10px;
+}
+.MyProfile-icon{
+    height:32px;
+    border-radius: 16px;
+    cursor:pointer;
+}
